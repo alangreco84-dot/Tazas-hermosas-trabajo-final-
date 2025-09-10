@@ -1,3 +1,118 @@
 .tomato-gb{
     background-color: tomato;
 }
+/* reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* estilos generales */
+
+body{
+    background-color: #0e0d0d;
+}
+
+/* estilos mobile */
+/* estilos de header */
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav ul{
+    list-style-type: none;
+    color: whitesmoke;
+    display: flex;
+    gap: 1rem;
+    padding-right: 1.5rem;
+}
+
+main{
+    height: 80vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 25%) ;
+    gap: 1rem;
+    padding: 1.5rem;
+    align-content: center;
+}
+
+main .img-dos, main .img-cinco{
+    display: none;
+}
+
+main div img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* estilos de footer */
+
+footer{
+    text-align: center;
+    color: whitesmoke;
+}
+
+/* estilos de tablet */
+@media screen and (min-width: 600px){
+    main{
+       grid-template-columns: repeat(2, 1fr);
+       grid-template-rows: repeat(2, 40%) ;
+    }
+
+    main .img-cuatro{
+        grid-column: span 2;
+    }
+}
+
+
+/* estilos de desktop */
+@media screen and (min-width: 1024px) {
+    main{
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 30% 30% 20% ;
+        grid-template-areas: 
+            "img1 img2 img3"
+            "img4 img5 img6"
+            "img7 img7 img7";
+    }
+
+main .img-dos, main .img-cinco{
+    display: block;
+}
+ 
+.img-uno{
+    grid-area: img1;
+}
+
+.img-dos{
+    grid-area: img2;
+}
+
+.img-tres{
+    grid-area: img3;
+}
+
+main .img-cuatro{
+    grid-area: img4;
+}
+
+.img-cinco{
+    grid-area: img5;
+}
+
+.img-seis{
+    grid-area: img6;
+}
+
+.img-siete{
+    grid-area: img7;
+}
+
+} 
