@@ -80,7 +80,7 @@ footer{
         grid-template-areas: 
             "img1 img2 img3"
             "img4 img5 img6"
-            "img7 img7 img7";
+            
     }
 
 main .img-dos, main .img-cinco{
@@ -111,8 +111,6 @@ main .img-cuatro{
     grid-area: img6;
 }
 
-.img-siete{
-    grid-area: img7;
-}
+
 
 } 
