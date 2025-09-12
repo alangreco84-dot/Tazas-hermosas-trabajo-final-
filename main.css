@@ -36,7 +36,7 @@ main{
     height: 80vh;
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: repeat(3, 25%) ;
+    grid-template-rows: repeat(3, 30%) ;
     gap: 1rem;
     padding: 1.5rem;
     align-content: center;
@@ -78,9 +78,8 @@ footer{
         grid-template-columns: repeat(3, 1fr);
         grid-template-rows: 30% 30% 20% ;
         grid-template-areas: 
-            "img1 img2 img3"
-            "img4 img5 img6"
-            
+            "img4 img2 img3"
+            "img1 img5 img6"
     }
 
 main .img-dos, main .img-cinco{
