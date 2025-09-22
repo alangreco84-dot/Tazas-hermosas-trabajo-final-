@@ -78,8 +78,9 @@ footer{
         grid-template-columns: repeat(3, 1fr);
         grid-template-rows: 30% 30% 20% ;
         grid-template-areas: 
-            "img4 img2 img3"
-            "img1 img5 img6"
+            "img1 img2 img3"
+            "img4 img5 img3"
+            "img4 img5 img7"
     }
 
 main .img-dos, main .img-cinco{
@@ -111,5 +112,4 @@ main .img-cuatro{
 }
 
 
-
-} 
+}
