@@ -42,13 +42,13 @@ main{
     align-content: center;
 }
 
-main .img-dos, main .img-cinco{
-    display: none;
+main .img-uno, main .img-siete{
+    display: block;
 }
 
 main div img{
-    width: 100%;
-    height: 100%;
+    width: 0%;
+    height: 0%;
     object-fit: cover;
 }
 
@@ -75,12 +75,13 @@ footer{
 /* estilos de desktop */
 @media screen and (min-width: 1024px) {
     main{
-        grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: 30% 30% 20% ;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 30% 30% 20% 20%;
         grid-template-areas: 
-            "img4 img2 img3"
-            "img4 img5 img3"
-            "img4 img5 img7"
+            "img1 img2 img3"
+            "img4 img5 img6"
+            "img4 img5 img6"
+            "img7 img7 img7"
     }
 
 main .img-dos, main .img-cinco{
@@ -111,5 +112,8 @@ main .img-cuatro{
     grid-area: img6;
 }
 
+.img-siete{
+    grid-area: img7;
+}
 
 }
